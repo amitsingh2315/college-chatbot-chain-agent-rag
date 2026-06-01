@@ -32,10 +32,8 @@ college_chatbot_web/.hf_cache/
 .ipynb_checkpoints/
 *.ipynb
 
+
 # ── OS files ──────────────────────────────────────────────
 .DS_Store
 Thumbs.db
 desktop.ini
-
-# ── Unchecked root files ──────────────────────────────────
-akgec_webdata.pdf

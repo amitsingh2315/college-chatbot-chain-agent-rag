@@ -1,12 +1,41 @@
+# ── Secrets ──────────────────────────────────────────────
 .env
-venv/
+college_chatbot_web/.env
+
+# ── Python ───────────────────────────────────────────────
 __pycache__/
+college_chatbot_web/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ── Virtual environments ──────────────────────────────────
+venv/
+.venv/
+env/
+
+# ── ChromaDB vector stores (rebuilt on Render) ───────────
 pdf_db/
 pdf_db_chain/
 pdf_db_multipdf_chain/
 chat_db/
 chat_db_chain/
-*.pyc
-.ipynb_checkpoints/
 whatsapp_db/
 whatsapp_db_bge/
+*.sqlite3
+
+# ── HuggingFace model cache ───────────────────────────────
+.hf_cache/
+college_chatbot_web/.hf_cache/
+
+# ── Jupyter notebooks ─────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── OS files ──────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Unchecked root files ──────────────────────────────────
+akgec_webdata.pdf
